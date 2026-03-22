@@ -1,0 +1,7 @@
+{
+  "prompt": "A vast dark cracked earth stretches endlessly to the horizon under a heavy overcast sky. Thousands of small children's school backpacks are scattered across the ground — red, yellow, blue, green — some upright, many tipped over and fallen, some torn and dusty with straps splayed open. The backpacks are densely packed in the foreground and become an uncountable sea of color stretching to the horizon. No children. No people. No weapons. The colors are vivid against the dark earth, which makes the absence feel more violent. Light is cold, low, and directional — long shadows. The mood is grief and scale. No text, no labels, no numbers, no charts. Single wide cinematic frame. Photorealistic. Shot from slightly low angle looking toward the horizon.",
+  "model": "DALL-E 3",
+  "dataset_name": "Children Recruited into Armed Forces, Our World in Data / UN",
+  "dataset_url": "https://ourworldindata.org/children-recruited-into-armed-forces",
+  "insight": "Tens of thousands of children are actively used as soldiers in conflicts today, some recruited as young as age 7, robbing them of education and childhood permanently."
+}
